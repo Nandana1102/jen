@@ -2,18 +2,11 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME      = "myapp"
+        IMAGE_NAME = "myapp"
         DOCKER_HUB_USER = "your_dockerhub_username"
     }
 
     stages {
-
-        stage('Clone') {
-            steps {
-                git branch: 'main',
-                    url: ''https://github.com/Nandana1102/jen.git''
-            }
-        }
 
         stage('Build Image') {
             steps {
