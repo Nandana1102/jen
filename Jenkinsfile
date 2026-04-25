@@ -11,7 +11,7 @@ pipeline {
         stage('Clone') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/your_username/your_repo.git'
+                    url: ''https://github.com/Nandana1102/jen.git''
             }
         }
 
